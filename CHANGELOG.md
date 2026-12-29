@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.1.0
+
+### Added
+
+- Ammo loader panel with a gamepad, from the weapon radial or from a magazine in the inventory. One panel per player, on their half: opening one no longer closes the other.
+- Bipod with a gamepad: automatic or manual mode, and resting it, in the weapon radial.
+- Hand grenades with a gamepad: the stick sets how far they go, and a mark on the ground shows where they will land. With LX Split Aim, a locked target sets the distance.
+- A notice on screen when an update of Gunworks changed something this mod patches.
+
+### Fixed
+
+- 40 mm rounds with a gamepad: the landing point now takes into account that the game measures the reticle from the character's chest (42.23). With LX Split Aim 1.1.0 it is read from the game itself.
+- T, U, G, Y and O act on whoever is on the keyboard, not always on player 1. The bipod keys acted on the last player to join.
+- The ammo loader panel no longer drops a magazine that is inside a bag.
+
 ## v1.0.0
 
 First version.

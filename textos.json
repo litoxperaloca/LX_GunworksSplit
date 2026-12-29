@@ -1,0 +1,27 @@
+{
+  "UI_LXGW_loader": {
+    "EN": "Load ammunition",
+    "ES": "Cargar munición",
+    "RU": "Зарядить боеприпасы"
+  },
+  "UI_LXGW_bipod_place": {
+    "EN": "Rest the bipod",
+    "ES": "Apoyar el bípode",
+    "RU": "Поставить сошки"
+  },
+  "UI_LXGW_bipod_to_auto": {
+    "EN": "Bipod: switch to automatic",
+    "ES": "Bípode: pasar a automático",
+    "RU": "Сошки: автоматически"
+  },
+  "UI_LXGW_bipod_to_manual": {
+    "EN": "Bipod: switch to manual",
+    "ES": "Bípode: pasar a manual",
+    "RU": "Сошки: вручную"
+  },
+  "UI_LXGW_bipod_aim": {
+    "EN": "Aim at a window, a table or a low wall",
+    "ES": "Apuntá hacia una ventana, una mesa o un muro bajo",
+    "RU": "Цельтесь в окно, стол или низкую стену"
+  }
+}
